@@ -4,7 +4,7 @@ Software Engineering student at the Universidad de Sevilla.
 
 Right now I'm mostly working with **Java** for university coursework, along with the basics of **Python, JavaScript, HTML, and CSS**.
 
-Outside of university, I work part-time teaching STEM subjects (Math, Physics & Tech) and co-produce two bilingual YouTube documentary channels using an AI-assisted production pipeline.
+Outside of university, I work part-time teaching STEM subjects (Math, Physics & Tech) and co-produce Spanish and English YouTube documentary channels using an AI-assisted production pipeline.
 
 **Degree progress**
 
