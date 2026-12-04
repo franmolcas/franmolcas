@@ -1,6 +1,6 @@
 ### Francisco Molina
 
-Software Engineering student at the Universidad de Sevilla.
+Software Engineering student at Universidad de Sevilla.
 
 Right now I'm mostly working with **Java** for university coursework, along with the basics of **Python, JavaScript, HTML, and CSS**.
 
