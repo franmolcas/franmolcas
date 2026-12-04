@@ -1,16 +1,19 @@
-## Hi there 👋
+### Francisco Molina
 
-<!--
-**franmolcas/franmolcas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at the Universidad de Sevilla.
 
-Here are some ideas to get you started:
+Right now I'm mostly working with **Java** for university coursework, along with the basics of **Python, JavaScript, HTML, and CSS**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of university, I work part-time teaching STEM subjects (Math, Physics & Tech) and co-produce two bilingual YouTube documentary channels using an AI-assisted production pipeline.
+
+**Degree progress**
+
+<img src="./progress.svg" alt="Degree progress: 30%" />
+
+---
+
+#### Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,git" />
+</p>
